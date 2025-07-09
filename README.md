@@ -1,14 +1,31 @@
-## 👋  **Hiya! I'm Kehkasha !** 👩‍💻
+## **Hiya! I'm Kehkasha !** 
+---
+### 👩‍💻 About Me
 
- A resolute data scientist driven by the power of machine learning and AI to tackle real-world challenges. 
-  My mission? Enhancing decision-making, optimizing processes, and ensuring ethical AI practices.
-    With a commitment to continuous learning and innovation, I aim to make a positive impact on both business and society.
+I’m a **Data Scientist** passionate about using **Machine Learning** and **AI** to solve real-world challenges, drive intelligent decision-making, and build ethical, scalable solutions.
 
-💼 **Current Role**: Data Science Intern at Intellipaat  
-🔄 **Career Transition**: Leveraging 8 years of experience in diverse roles to excel in Data Science  
-🎓 **Education**: Bachelor's in Computer Science (BE)  
+💡 With over **8 years of professional experience across diverse roles and industries**, I bring a unique blend of business understanding and technical skills to my data science work.
+
+🎯 **My mission:**
+
+* Empower organizations with actionable insights
+* Optimize operations using intelligent systems
+* Champion **responsible and explainable AI**
+
+📚 I hold a **Bachelor’s in Computer Science (BE)** and an **Advanced Certification in Data Science & AI from IIT Roorkee**.
 
 ---
+
+### 🧩 Career Snapshot: 8+ Years of Diverse Experience
+
+* 📊 **Data & Business Analysis** – Translating business problems into analytical solutions using SQL, Excel, Python, and Power BI
+* 🧾 **Payroll & HR Analytics** – Automating payroll processes, analyzing attrition trends, and optimizing workforce strategies
+* 💼 **Client-Facing Roles** – Delivering insights and managing stakeholder expectations across multiple domains
+* 🖥️ **Tech & Software** – Strong foundation in computer science, including programming, systems, and data structures
+* 🧠 **AI & ML Projects** – Real-world applications in recommendation systems, computer vision, NLP, and gesture-based interaction
+
+---
+
 
 ### My Journey
 
@@ -28,25 +45,6 @@
 
 ---
 
-### Why Data Science? 🌟
-                                                                    
-
-For years, I stood at the brink,  
-Hesitant, unsure, afraid to think,  
-A gap so wide, no experience to show,  
-But a passion within, eager to grow. 🌱
-
-Fear held me back, like shadows in night,  
-Yet my love for data ignited a light. 💡  
-I took the leap, with heart open wide,  
-Believing in dreams, casting doubts aside. ✨
-
-With dedication and effort, I strive to ascend,  
-In the world of data, where numbers blend.  
-To excel, to innovate, to make my mark,  
-Guided by the fire, that ignites my spark. 🔥
-
--------
 
 ### Looking Forward
 
