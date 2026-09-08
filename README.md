@@ -4,7 +4,7 @@
 
 I’m a **Data Scientist** passionate about using **Machine Learning** and **AI** to solve real-world challenges, drive intelligent decision-making, and build ethical, scalable solutions.
 
-With over **8 years of professional experience across diverse roles and industries**, I bring a unique blend of business understanding and technical skills to my data science work.
+With over **9 years of professional experience across diverse roles and industries**, I bring a unique blend of business understanding and technical skills to my data science work.
 
  **My mission:**
 
