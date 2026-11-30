@@ -46,6 +46,14 @@ With over **9 years of professional experience across diverse roles and industri
 ---
 
 
+### Entrepreneurship
+
+Alongside my Data Science and AI journey, I also run **[Rooted & Radiant](https://github.com/kehkasha18/Rooted-and-Radiant)**, an independent small business focused on wholesome, nature-inspired living. I manage the business primarily offline and maintain its website as an online brand presence and product showcase.
+
+[Visit the Rooted & Radiant website](https://kehkasha18.github.io/Rooted-and-Radiant/)
+
+---
+
 ### Looking Forward
 
 I am eager to contribute my skills and passion to a dynamic team, where I can make a meaningful impact as a Data Scientist. Let's connect and explore how we can innovate together!
